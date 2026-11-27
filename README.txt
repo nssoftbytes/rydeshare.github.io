@@ -11,7 +11,7 @@ Files
 - robots.txt, sitemap.xml    for search engines
 - CNAME, .nojekyll           for GitHub Pages with the domain rydeshare.eu
 
-Forms (Formspree form mdegbvea, same as nssoftbytes.com)
+Forms (Formspree form, same as nssoftbytes.com)
 - Waitlist         subject "RydeShare waitlist"
 - Partner enquiry  subject "RydeShare partnership enquiry"
 Shareable waitlist link: https://rydeshare.eu/#waitlist
